@@ -1,3 +1,9 @@
-(1)MysqlをPCにインストール
+# DBの接続方法  
+## Mysqlをインストール
+以下のサイトからインストーラをDL  
+`https://www.mysql.com/jp/`
 
-(2)
+参考)https://www.dbonline.jp/mysql/install/
+
+## スキーマ設定
+ha-db/src/main/resources/mybatis-config.xmlのuserとpasswordをインストール時に用意した物を設定する。
