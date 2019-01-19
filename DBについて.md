@@ -6,6 +6,7 @@ ORMはMyBatis
 # 02_DB変更  
 ## テーブル追加  
 ### DB側の対応  
+`ha-tool\src\main\resources\META-INF\target.properties`の`baseDir`を適宜変更して下さい。  
 `ha-tool\src\main\resources\META-INF\DB.xlsx`  
 に新しいテーブル定義を追加して下さい。  
 
@@ -18,7 +19,7 @@ ORMはMyBatis
 **※DB側の対応が終わってから実行して下さい**
 
 ## カラム追加  
-`ha-tool\src\main\resources\META-INF\target.properties'の`baseDir`を適宜変更して下さい。  
+`ha-tool\src\main\resources\META-INF\target.properties`の`baseDir`を適宜変更して下さい。  
 `ha-tool\src\main\resources\META-INF\DB.xlsx`  
 の「追加フラグ」に「1」を入力して保存して下さい。  
 `ha-tool\src\main\java\jp\co\ha\tool\executor\SqlExecutor.java`  
