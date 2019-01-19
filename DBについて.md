@@ -1,6 +1,7 @@
 # 概要
-
-***
+使用するDBはMySQL  
+ORMはMyBatis  
+としています。
 
 
 # DB変更  
