@@ -7,9 +7,9 @@ ORMはMyBatis
 ## テーブル追加  
 ### DB側の対応
 ### Java側の対応
-`ha-db\src\main\resources\generatorConfig.xml`
-の
-`<table schema="work3g" tableName="追加するテーブル名" />`
+`ha-db\src\main\resources\generatorConfig.xml`  
+の  
+`<table schema="work3g" tableName="追加するテーブル名" />`  
 を追加して実行してください。  
 **※DB側の対応が終わってから実行して下さい**
 
