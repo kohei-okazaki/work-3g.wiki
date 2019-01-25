@@ -6,4 +6,5 @@
 参考)https://www.dbonline.jp/mysql/install/
 
 ## スキーマ設定
-ha-db/src/main/resources/mybatis-config.xmlのuserとpasswordをインストール時に用意した物を設定する。
+`ha-db/src/main/resources/mybatis-config.xml`の`user`と`password`に  
+インストール時に用意した物を設定する。
