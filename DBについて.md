@@ -5,7 +5,7 @@ ORMは**MyBatis**
 
 # 02_DB変更  
 ## テーブル追加  
-### DB側の対応  
+* ### DB側の対応  
 `ha-tool\src\main\resources\META-INF\target.properties`の`baseDir`を各プロジェクトまでのパスを指定して下さい。  
 `ha-tool\src\main\resources\META-INF\target.properties`の`targetTable`に出力先テーブル名を指定して下さい。  
 `ha-tool\src\main\resources\META-INF\DB.xlsx`に新しいテーブル定義を追加して下さい。  
