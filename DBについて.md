@@ -1,7 +1,7 @@
 # 01_概要
-使用するDBは  
-* MySQL  
-ORMは  
+使用するDB  
+* MySQL
+ORM
 * MyBatis  
 としています。
 
