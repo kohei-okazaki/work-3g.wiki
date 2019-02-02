@@ -1,8 +1,6 @@
 # 01_概要
-使用するDB  
-* MySQL
-ORM
-* MyBatis  
+DBは**MySQL**  
+ORMは**MyBatis**  
 としています。
 
 # 02_DB変更  
