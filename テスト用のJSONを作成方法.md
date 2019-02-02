@@ -1,0 +1,3 @@
+# JSON作成ツール  
+`ha-resource/menu/html/api/**.html`  
+から必要な情報を設定して実行  
