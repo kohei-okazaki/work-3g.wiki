@@ -30,11 +30,8 @@ ORMは**MyBatis**
 
 ## カラム変更  
 * ### DB側の対応  
-`ha-resource/menu/html/columnChange.html`  
-からDDLを作成して適宜実行してください。  
+1. `ha-resource/menu/html/columnChange.html`からDDLを作成して適宜実行してください。  
 
 * ### Java側の対応
-`ha-db\src\main\resources\generatorConfig.xml`の    
-`<table schema="work3g" tableName="追加するテーブル名" />`  
-を追加して実行してください。  
+1. `ha-db\src\main\resources\generatorConfig.xml`の`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行してください。  
 **※DB側の対応が終わってから実行して下さい** 
