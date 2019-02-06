@@ -1,8 +1,8 @@
 # JSON作成ツール  
 
 ## 01_作成手順  
-`ha-resource/menu/html/api/**.html`  
-から必要な情報を設定して実行して下さい。  
+1. `ha-resource/menu/html/api/index.html`  を開いてブラウザで開いて下さい。  
+2. 左のメニューから作成したいJSONのhtmlを開き、必要な情報を設定して「作成」ボタンを押して下さい。  
 
 APIで必要なJSONが出力されます。  
 
