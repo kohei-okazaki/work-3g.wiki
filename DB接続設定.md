@@ -7,4 +7,4 @@ https://www.mysql.com/jp/
 
 ## スキーマ設定
 `ha-db/src/main/resources/mybatis-config.xml`の`user`と`password`に  
-インストール時に用意した物を設定する。
+インストール時に用意した物を設定して下さい。
