@@ -1,8 +1,7 @@
 # 01_概要  
-|#|DB|ORM|  
-|:----:|----|----|  
-|1|DB|MySQL|  
-|2|ORM|MyBatis|  
+
+DBはMySQL  
+ORMはMyBatis  
 
 としています。
 
