@@ -1,6 +1,6 @@
 # 01_概要  
 
-DBはMySQL  
+DBは_MySQL_  
 ORMはMyBatis  
 
 としています。
