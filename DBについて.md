@@ -31,8 +31,6 @@ ORMは`MyBatis`
 |3|`ha-tool\src\main\java\jp\co\ha\tool\executor\SqlExecutor.java`を実行してDDLを作成し、適用して下さい。|
 
 * ### Java側の対応
-1. `ha-db\src\main\resources\generatorConfig.xml`に`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行して下さい。
-
 |#|作業手順|
 |:----:|----|  
 |1|`ha-db\src\main\resources\generatorConfig.xml`に`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行して下さい。|
@@ -41,7 +39,9 @@ ORMは`MyBatis`
 
 ## カラム変更  
 * ### DB側の対応  
-1. `ha-resource/menu/html/columnChange.html`からDDLを作成して適宜実行してください。  
+|#|作業手順|
+|:----:|----|  
+|1|`ha-resource/menu/html/columnChange.html`からDDLを作成して適宜実行してください。|
 
 * ### Java側の対応
 1. `ha-db\src\main\resources\generatorConfig.xml`に`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行して下さい。  
