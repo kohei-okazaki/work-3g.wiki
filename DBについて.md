@@ -9,9 +9,9 @@ ORMは`MyBatis`
 * ### DB側の対応  
 |#|作業手順|
 |:----:|----|
-|1|`ha-tool\src\main\resources\META-INF\target.properties`の`baseDir`を各プロジェクトまでのパスを指定して下さい。|
-|2|`ha-tool\src\main\resources\META-INF\target.properties`の`targetTable`に出力対象テーブル名（物理名で）を指定して下さい。|
-|3|`ha-tool\src\main\resources\META-INF\DB.xlsx`に新しいテーブル定義を追加して下さい。|
+|1|`ha-tool\src\main\resources\META-INF\target.properties`の`baseDir`を  各プロジェクトまでのパスを指定して下さい。|
+|2|`ha-tool\src\main\resources\META-INF\target.properties`の`targetTable`に  出力対象テーブル名（物理名で）を指定して下さい。|
+|3|`ha-tool\src\main\resources\META-INF\DB.xlsx`に  新しいテーブル定義を追加して下さい。|
 |4|`ha-tool\src\main\java\jp\co\ha\tool\executor\SqlExecutor.java`を実行してDDLを作成し、適用して下さい。|
 
 
