@@ -1,8 +1,8 @@
 # 01_概要  
-|#|DB|ORM|
-|:----:|----|----|
-|1|DB|MySQL|
-|2|ORM|MyBatis|
+|#|DB|ORM|  
+|:----:|----|----|  
+|1|DB|MySQL|  
+|2|ORM|MyBatis|  
 としています。
 
 # 02_DB変更  
