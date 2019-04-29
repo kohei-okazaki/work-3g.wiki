@@ -44,5 +44,8 @@ ORMは`MyBatis`
 |1|`ha-resource/menu/html/columnChange.html`からDDLを作成して適宜実行してください。|
 
 * ### Java側の対応
-1. `ha-db\src\main\resources\generatorConfig.xml`に`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行して下さい。  
+|#|作業手順|
+|:----:|----|  
+|1|`ha-db\src\main\resources\generatorConfig.xml`に`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行して下さい。| 
+
 **※DB側の対応が終わってから実行して下さい** 
