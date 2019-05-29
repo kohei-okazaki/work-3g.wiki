@@ -54,7 +54,7 @@ ORMは`MyBatis`
 ## 99_1_MySQLをインストール  
 以下のサイトからインストーラをダウンロード  
 https://www.mysql.com/jp/  
-(参考)https://www.dbonline.jp/mysql/install/  
+【参考】https://www.dbonline.jp/mysql/install/  
 
 ## 99_2_スキーマ設定  
 `ha-db/src/main/resources/mybatis-config.xml`に`user`と`password`にインストール時に用意したものを設定してください。  
