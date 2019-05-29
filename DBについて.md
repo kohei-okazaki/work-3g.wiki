@@ -48,4 +48,13 @@ ORMは`MyBatis`
 |:----:|----|  
 |1|`ha-db\src\main\resources\generatorConfig.xml`に`<table schema="work3g" tableName="追加するテーブル名" />`を追加して実行して下さい。| 
 
-**※DB側の対応が終わってから実行して下さい** 
+**※DB側の対応が終わってから実行して下さい**  
+
+# 99_その他  
+## 99_1_MySQLをインストール  
+以下のサイトからインストーラをダウンロード  
+https://www.mysql.com/jp/  
+(参考)https://www.dbonline.jp/mysql/install/  
+
+## 99_2_スキーマ設定  
+'ha-db/src/main/resources/mybatis-config.xml'に'user'と'password'にインストール時に用意したものを設定してください。  
