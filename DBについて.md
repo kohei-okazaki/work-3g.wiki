@@ -57,4 +57,6 @@ https://www.mysql.com/jp/
 【参考】https://www.dbonline.jp/mysql/install/  
 
 ## 99_2_スキーマ設定  
-`ha-db/src/main/resources/mybatis-config.xml`に`user`と`password`にインストール時に用意したものを設定してください。  
+`ha-db/src/main/resources/mybatis-config.xml`  
+`ha-common/src/main/resources/META-INF/jdbc.properties`  
+に`user`と`password`にインストール時に用意したものを設定してください。  
