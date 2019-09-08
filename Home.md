@@ -1,1 +1,1 @@
-Welcome to the work-3g wiki!
+work-3g wiki
