@@ -1,13 +1,13 @@
-## 01_Anacondaをインストール  
+## 02_01_Anacondaをインストール  
 https://www.anaconda.com/download/#windows  
 でウィザードはほとんどデフォルトでいい  
 
-## 02_Eclipseを設定
+## 02_02_Eclipseを設定
 `eclipse開く` → `ヘルプ` → `eclipseマーケットプレイス` → `PyDevを検索してInstall`  
 インタープリターは01でインストールしたAnacondaのパスを設定する  
 
 
-## その他  
+## 02_99_その他  
 後述のコマンドはコマンドプロンプトではなく、  
 Anaconda Promptで行う。
 ### Anaconda Promptの開き方  
