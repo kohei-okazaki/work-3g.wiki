@@ -18,7 +18,7 @@ Eclipseを開いて以下の操作で [01_Java開発環境構築](https://github
 |6|追加 選択|
 |7|Apache Tomcat v9.0 選択|
 |8|次へ 選択|
-|9|名前=Amazon Corretto, JRE=インストール済のJREから「03_01_JRE設定」で設定したJREを選択|
+|9|名前=Amazon Corretto, JRE=インストール済のJREから[03_01_JRE設定](https://github.com/kohei-okazaki/work-3g/wiki/03_Eclipse%E8%A8%AD%E5%AE%9A#03_01_jre%E8%A8%AD%E5%AE%9A)で設定したJREを選択|
 
 
 `サーバビュー` -> `新規` -> `Tomcat v9.0 サーバー`  
