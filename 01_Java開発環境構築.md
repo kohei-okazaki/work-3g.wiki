@@ -1,4 +1,4 @@
-## 00_01_Javaダウンロード  
+## 01_01_Javaダウンロード  
 以下から各PCのOSなどに合わせ、Java8をインストール  
 [Amazon CorrettoのJava8](https://docs.aws.amazon.com/ja_jp/corretto/latest/corretto-8-ug/downloads-list.html)  
 コマンドプロンプトやターミナルで以下を実行  
