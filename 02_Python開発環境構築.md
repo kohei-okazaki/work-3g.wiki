@@ -13,8 +13,7 @@ https://www.anaconda.com/download/#windows
 |インタープリター実行可能ファイル|C:\Users\${user}\anaconda3\python.exe|
 
 ## 02_99_その他  
-後述のコマンドはコマンドプロンプトではなく、  
-Anaconda Promptで行う。
+後述のコマンドはコマンドプロンプトではなく、Anaconda Promptで行う。  
 ### Anaconda Promptの開き方  
 Windowsキーを押して `Anaconda Prompt` と入力  
 
