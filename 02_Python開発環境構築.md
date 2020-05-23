@@ -3,9 +3,14 @@ https://www.anaconda.com/download/#windows
 でウィザードはほとんどデフォルトでいい  
 
 ## 02_02_Eclipseを設定
-`eclipse開く` → `ヘルプ` → `eclipseマーケットプレイス` → `PyDevを検索してInstall`  
-インタープリターは01でインストールしたAnacondaのパスを設定する  
+`ヘルプ` → `eclipseマーケットプレイス` → `PyDevを検索してInstall`  
 
+インタープリターは01でインストールしたAnacondaのパスを設定する  
+`ウィンドゥ` → `設定` → `PyDev` → `インタープリター` → `Pythonインタープリター` → 一番上の`Blowse for python...`
+|項目名|設定値|
+|:----|:----|
+|インタープリター名|app-python|
+|インタープリター実行可能ファイル|C:\Users\${user}\anaconda3\python.exe|
 
 ## 02_99_その他  
 後述のコマンドはコマンドプロンプトではなく、  
