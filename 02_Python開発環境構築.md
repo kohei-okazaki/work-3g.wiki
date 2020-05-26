@@ -10,7 +10,8 @@
 |項目名|設定値|
 |:----|:----|
 |インタープリター名|app-python|
-|インタープリター実行可能ファイル|Windowsの場合 `C:\Users\${user}\anaconda3\python.exe` MacOSの場合 '/Library/Java/Extensions/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/bin'|
+|インタープリター実行可能ファイル|Windowsの場合 `C:\Users\${user}\anaconda3\python.exe`|
+||MacOSの場合 `/Users/${user}/opt/anaconda3/bin/python3.7`|
 
 ## 02_99_その他  
 後述のコマンドはコマンドプロンプトではなく、Anaconda Promptで行う。  
