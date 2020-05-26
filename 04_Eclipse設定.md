@@ -4,7 +4,9 @@ Eclipseを開いて以下の操作で [01_Java開発環境構築](https://github
 `ウィンドゥ` -> `設定` -> `Java` -> `インストール済のJRE` -> `インストール済のJRE` -> `標準VM`  
 |項目名|設定値|
 |:----|:----|
-|JRE ホーム(J)|Amazon Correttoを配置したディレクトリ(デフォルトであれば右記のディレクトリになるはず(C:\Program Files\Amazon Corretto\jre8\bin))|
+|JRE ホーム(J)|Amazon Correttoを配置したディレクトリ(デフォルトであれば以下のディレクトリになるはず)|
+|Windowsの場合|`C:\Program Files\Amazon Corretto\jre8\bin`|
+|MacOSの場合|`/Library/Java/Extensions/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/bin`|
 |JRE 名(N)|Amazon Corretto|
 
 ## 04_02_Tomcatサーバー設定  
