@@ -1,6 +1,6 @@
 ## 02_01_Anacondaをインストール  
-https://www.anaconda.com/download/#windows  
-でウィザードはほとんどデフォルトでいい  
+[Anacondaの公式インストーラDLページ](https://www.anaconda.com/products/individual)  
+上記サイトの下部の各OSに合わせてインストーラをダウンロード    
 
 ## 02_02_Eclipseを設定
 `ヘルプ` → `eclipseマーケットプレイス` → `PyDevを検索してInstall`  
