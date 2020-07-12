@@ -1,4 +1,4 @@
-## 04_01_JRE設定  
+## 05_01_JRE設定  
 Eclipseを開いて以下の操作で [01_Java開発環境構築](https://github.com/kohei-okazaki/work-3g/wiki/01_Java%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89) で設定したJavaを参照できるようにする  
 
 `ウィンドゥ` -> `設定` -> `Java` -> `インストール済のJRE` -> `インストール済のJRE` -> `標準VM`  
@@ -9,7 +9,7 @@ Eclipseを開いて以下の操作で [01_Java開発環境構築](https://github
 |MacOSの場合|`/Library/Java/Extensions/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home/bin`|
 |JRE 名(N)|Amazon Corretto|
 
-## 04_02_Tomcatサーバー設定  
+## 05_02_Tomcatサーバー設定  
 |#|作業|
 |:----|:----|
 |1|パッケージエクスプローラ上で右クリック|
@@ -25,7 +25,7 @@ Eclipseを開いて以下の操作で [01_Java開発環境構築](https://github
 
 `サーバビュー` -> `新規` -> `Tomcat v9.0 サーバー`  
 
-### 04_02_01_Dashboardサーバーの場合  
+### 05_02_01_Dashboardサーバーの場合  
 |#|作業|
 |:----|:----|
 |1|サーバービュー上で右クリック|
@@ -39,7 +39,7 @@ Eclipseを開いて以下の操作で [01_Java開発環境構築](https://github
 |サーバー名(M)|dashboard-server|
 |サーバー・ランタイム環境(R)|Amazon Corretto|
 
-### 04_02_02_APIサーバーの場合  
+### 05_02_02_APIサーバーの場合  
 |#|作業|
 |:----|:----|
 |1|サーバービュー上で右クリック|
