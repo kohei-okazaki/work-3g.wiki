@@ -6,5 +6,5 @@
 `node -v`  
 
 ## 04_02_npmコマンドを実行  
-ha-node上で以下のコマンドを実行
+ha-node上で以下のコマンドを実行  
 `npm install`  
