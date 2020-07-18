@@ -9,3 +9,11 @@
 [アプリダウンロード](https://github.com/kohei-okazaki/work-3g/wiki/00_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%89%8B%E9%A0%86#00_05_%E3%82%A2%E3%83%97%E3%83%AA%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)  
 ↑より、ローカルPCにダウンロードしたha-node上で以下のコマンドを実行  
 `npm install`  
+
+## 04_03_モジュールの更新  
+ha-nodeプロジェクト上でコマンドプロンプトを開き、以下のコマンドを実行  
+`npm update`  
+
+## 04_04_モジュールの追加  
+ha-nodeプロジェクト上でコマンドプロンプトを開き、以下のコマンドを実行  
+`npm install --save ${module_name}`  
