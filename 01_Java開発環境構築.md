@@ -26,4 +26,4 @@
 |項目名|設定値|
 |:----|:----|
 |AWS Access Key ID|${事前に連携されたAWSアクセスキー}|  
-|AWS Secret Access Key|${事前に連携されたAWSアクセスキー}|  
+|AWS Secret Access Key|${事前に連携されたAWS秘密アクセスキー}|  
