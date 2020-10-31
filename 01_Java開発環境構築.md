@@ -15,5 +15,9 @@
 [aws cli インストーラ_Windows](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/cli-chap-install.html)  
 [aws cli インストーラ_Mac](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/install-cliv2-mac.html)  
 
-上記完了後に、コマンドプロンプト or ターミナルで以下のコマンドを実行  
+上記完了後に、コマンドプロンプト or ターミナルで以下のコマンドを実行し、バージョン情報が正しく表示されていればOK  
+`aws --version`  
+
+次に以下のコマンドでローカル端末にAWSのIAMユーザを設定する  
+この設定をしないとAWS-SDKより、AWS-APIが叩けなくなり、AWSのサービスが使えなくなる  
 `aws configure`  
