@@ -6,4 +6,14 @@
 以下が出力されていればOK  
 `openjdk version "1.8.0_252"`  
 `OpenJDK Runtime Environment Corretto-8.252.09.2 (build 1.8.0_252-b09)`  
-`OpenJDK 64-Bit Server VM Corretto-8.252.09.2 (build 25.252-b09, mixed mode)` 
+`OpenJDK 64-Bit Server VM Corretto-8.252.09.2 (build 25.252-b09, mixed mode)`  
+
+## 01_02_AWS CLIアカウントを設定  
+以下より、aws cliインストーラを取得し、インストールを行う  
+▼参考  
+[aws cli インストール手順_Windows](https://qiita.com/Inon/items/c3c0116445883c088bb2)  
+[aws cli インストーラ_Windows](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/cli-chap-install.html)  ]  
+[aws cli インストーラ_Windows](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/install-cliv2-mac.html)   ]  
+
+上記完了後に、コマンドプロンプト or ターミナルで以下のコマンドを実行  
+`aws configure`  
