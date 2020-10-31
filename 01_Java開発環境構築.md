@@ -27,3 +27,9 @@
 |:----|:----|
 |AWS Access Key ID|${事前に連携されたAWSアクセスキー}|  
 |AWS Secret Access Key|${事前に連携されたAWS秘密アクセスキー}|  
+
+またここで設定した情報については以下のパスのファイルに書き込まれる
+|項目名|設定値|
+|:----|:----|
+|Windows|C:\Users\${ユーザ名}\.aws\credentials|  
+|Mac||  
