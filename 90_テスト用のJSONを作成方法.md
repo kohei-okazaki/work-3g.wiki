@@ -3,7 +3,7 @@
 ### 90_01_作成手順  
 |#|作業手順|
 |:----|:----|
-|1|`ha-resource/99_tool/menu/html/index.html`  をブラウザから開いて下さい。|
+|1|`ha-asset/99_tool/menu/html/index.html`  をブラウザから開いて下さい。|
 |2|左のメニューから作成したいJSONのhtmlを開き、必要な情報を設定して「作成」ボタンを押して下さい。|
 |3|APIで必要なJSONが出力されます。|
 
