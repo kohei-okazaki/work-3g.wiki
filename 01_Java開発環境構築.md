@@ -12,7 +12,7 @@
 以下より、aws cliインストーラを取得し、インストールを行う  
 ▼参考  
 [aws cli インストール手順_Windows](https://qiita.com/Inon/items/c3c0116445883c088bb2)  
-[aws cli インストーラ_Windows](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/cli-chap-install.html)  
+[aws cli インストーラ_Windows](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/install-cliv2-windows.html)  
 [aws cli インストール手順_Mac](https://qiita.com/NorihitoYamamoto/items/badd32785078bc944089)  
 [aws cli インストーラ_Mac](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/install-cliv2-mac.html)  
 
